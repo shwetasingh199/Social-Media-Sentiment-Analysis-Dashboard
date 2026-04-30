@@ -105,7 +105,7 @@ streamlit run app/app.py
 
 ### Dashboard
 
-![Dashboard](images/dashboard(2).png)
+![dashboard(2)](images/dashboard(2).png)
 
 ### CSV_uploading
 
